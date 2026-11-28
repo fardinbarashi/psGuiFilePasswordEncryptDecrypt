@@ -52,12 +52,6 @@ Go to **Decrypt > Select file to decrypt...** and select the file. The password 
 
 ---
 
-## Security
-
-Encrypted passwords can only be decrypted by the same user on the same machine they were encrypted on.
-
----
-
 <p align="center">
   Made by <a href="https://www.linkedin.com/in/fardin-barashi-a56310a2/">Fardin Barashi</a> · <a href="LICENSE">License</a>
 </p>
